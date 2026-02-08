@@ -1,0 +1,55 @@
+# Temporary files
+*.log
+*.tmp
+tmp/
+
+# Sensitive data (keep local)
+*.local.md
+memory/email-state-*.json
+.env
+
+# Backups
+*.backup.*
+
+# CSV data files (local data)
+*.csv
+
+# Build artifacts
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.webp
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Python
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Images (unless you want to track them)
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.webp
+
+# IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
