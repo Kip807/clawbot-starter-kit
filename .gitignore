@@ -1,0 +1,36 @@
+# Temporary files
+*.log
+*.tmp
+tmp/
+
+# Sensitive data (keep local)
+*.local.md
+memory/email-state-*.json
+
+# Backups
+*.backup.*
+
+# CSV data files (local data)
+*.csv
+
+# Build artifacts
+node_modules/
+__pycache__/
+*.pyc
+*.webp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Nested git repos (these are their own projects)
+Billing/
+Dev/
+KipBlog/
+MoltbotSkills/
+Researcher/
+SentimentTrading/
+SwiftQuote/
+kp-kb/
+acip/
+skills/
